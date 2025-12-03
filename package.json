@@ -1,0 +1,27 @@
+{
+  "name": "aether-tales",
+  "version": "1.0.0",
+  "description": "AetherTales – AI Story Generator",
+  "type": "module",
+  "main": "src/scripts/app.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "live": "live-server src"
+  },
+  "keywords": [
+    "AI",
+    "story",
+    "generator",
+    "chatbot"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}

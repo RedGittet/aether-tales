@@ -1,0 +1,87 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1a1a2e; /* Midnight Blue */
+    color: #eaeaea; /* Mist White */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #16213e; /* Shadow Black */
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #f9a826; /* Story Gold */
+    font-size: 2.5em;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #0f3460; /* Soft Violet */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 1em;
+}
+
+button {
+    background-color: #f9a826; /* Story Gold */
+    color: #1a1a2e; /* Midnight Blue */
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #e8b500; /* Lighter Story Gold */
+}
+
+.chat-box {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #16213e; /* Shadow Black */
+    border-radius: 5px;
+}
+
+.message {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.user-message {
+    background-color: #f9a826; /* Story Gold */
+    color: #1a1a2e; /* Midnight Blue */
+    align-self: flex-end;
+}
+
+.ai-message {
+    background-color: #0f3460; /* Soft Violet */
+    color: #eaeaea; /* Mist White */
+    align-self: flex-start;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    button {
+        width: 100%;
+    }
+}

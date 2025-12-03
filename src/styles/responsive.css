@@ -1,0 +1,67 @@
+/* Responsive styles for AetherTales – AI Story Generator */
+
+body {
+    font-size: 16px;
+}
+
+.header {
+    padding: 20px;
+    text-align: center;
+}
+
+.input-container {
+    margin: 20px;
+}
+
+.chat-box {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.story-output {
+    margin: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+@media (max-width: 768px) {
+    .header {
+        font-size: 1.5em;
+    }
+
+    .input-container {
+        margin: 10px;
+    }
+
+    .chat-box {
+        max-height: 300px;
+    }
+
+    .story-output {
+        margin: 10px;
+        padding: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .header {
+        font-size: 1.2em;
+    }
+
+    .input-container {
+        margin: 5px;
+    }
+
+    .chat-box {
+        max-height: 200px;
+    }
+
+    .story-output {
+        margin: 5px;
+        padding: 5px;
+    }
+}
